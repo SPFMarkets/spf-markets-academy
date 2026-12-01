@@ -25,3 +25,5 @@
 - [x] Marketing homepage at `/` (hero, curriculum, features, broker CTA, Telegram) — all cross-links updated
 - [x] Email gate: /lessons requires a registered student account; signup collects the student's full name
 - [x] Locked names: registered display names can never be changed (database-enforced) and appear on transcript + certificate (read-only)
+- [ ] Confirmation email retry and return flow (delivery verification pending sender setup)
+- [ ] Google sign-in returns students to classes after authentication

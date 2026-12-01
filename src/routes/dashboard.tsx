@@ -22,6 +22,8 @@ export const Route = createFileRoute("/dashboard")({
         content:
           "Quiz completion counts and average scores for every lesson in the SPF Markets forex curriculum.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   beforeLoad: async () => {
