@@ -21,6 +21,7 @@ export type Database = {
           issued_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cert_number: string
           graduate_name: string
@@ -41,6 +42,7 @@ export type Database = {
           display_name: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name?: string | null
@@ -62,6 +64,7 @@ export type Database = {
           total: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string
           id?: string
@@ -86,6 +89,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -119,7 +123,7 @@ export type Database = {
         }[]
       }
       lesson_stats: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avg_score: number
           completions: number
